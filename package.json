@@ -1,0 +1,14 @@
+{
+  "name": "local-connect-ui",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=apps/dashboard",
+    "build": "npm run build --workspace=apps/dashboard",
+    "preview": "npm run preview --workspace=apps/dashboard",
+    "test:e2e": "npm run test:e2e --workspace=apps/dashboard"
+  }
+}
